@@ -1,0 +1,116 @@
+
+.sign_in {
+  border-radius: 15px;
+  background-color: #ed3f4a;
+  color: #ffffff;
+  border: none;
+  padding: 5px 10px;
+}
+  .heading {
+  background-color: rgb(3, 22, 64);
+  padding: 20px 50px;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  }
+.heading h1 {
+  color: white;
+  font-size: 100;
+}
+body {
+  margin: 0px;
+  font-family: "Roboto", sans-serif;
+}
+
+
+.heading_links a {
+  color: white;
+  padding: 5px 15px;
+  text-decoration: none;
+}
+
+.heading_links a:hover {
+  background-color: rgb(113, 113, 113);
+  border-radius: 15px;
+}
+.sign_in:hover {
+  border-radius: 15px;
+  border: none;
+  padding: 5px 10px;
+}
+.leading {
+  background-color: rgb(3, 22, 64);
+  display: flex;
+  margin: 0;
+  padding: 20px 50px;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  border-radius: 0 0 50px 50px;
+}
+.leading span {
+  font-size: x-large;
+}
+.leading-images img {
+  height: 300px;
+  margin: none;
+  border-radius:20px;
+}
+.leading-search input {
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  height: 25px;
+  padding: 0.5px 10px;
+}
+.leading button {
+  border-radius: 15px;
+  background-color: #ed3f4a;
+  color: #ffffff;
+  border: none;
+  padding: 5px 20px;
+  position: absolute;
+  left: 200px;
+}
+button:hover {
+  background-color: #ca121e;
+}
+.clinics{
+  padding:20px 50px
+
+}
+.clinics-header h1{
+  margin-top: 0px;
+  margin-bottom: 50px;
+
+}
+.clinic-info {
+padding: 10px;
+}
+.clinic-info h2{
+  margin: 0px;
+}
+.clinic-info p{
+  margin: 0px;
+}
+
+.clinics-cards{
+  width: 300px;
+  background-color: rgb(186, 185, 185);
+  border-radius: 20px;
+}
+.clinic-img img{
+  width:300px;
+  height:200px;
+  border-radius: 20px 20px 0 0;
+}
+.cards{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.clinics-cards:hover{
+  padding: +15;
+  background-color: rgb(116, 110, 110);
+}
